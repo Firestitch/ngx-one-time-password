@@ -76,8 +76,8 @@ export class OneTimePasswordsComponent implements OnInit, OnDestroy {
 
   private _initListConfig(): void {
     this.listConfig = {
-      sort: { value: 'create_date', direction: 'desc' },
-      sorts: [{ value: 'used_date', name: 'Used date' }],
+      sort: { value: 'createDate', direction: 'desc' },
+      sorts: [{ value: 'usedDate', name: 'Used date' }],
       actions: [
         {
           label: 'Create',
